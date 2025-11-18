@@ -6,7 +6,13 @@
  */
 
 import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
+import {
+  StatusBar,
+  StyleSheet,
+  Text,
+  useColorScheme,
+  View,
+} from 'react-native';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
@@ -14,7 +20,30 @@ function App() {
   return (
     <View style={styles.container}>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <NewAppScreen templateFileName="App.tsx" />
+      <View
+        style={{
+          backgroundColor: 'white',
+          borderColor: 'green',
+          borderWidth: 2,
+        }}
+      >
+        <Text style={{ color: 'red' }}>Hello World!</Text>
+        <Text style={{ color: '#000' }}>Hello World!</Text>
+        <Text style={{ color: 'white' }}>Hello World!</Text>
+        <Text style={{ color: 'green' }}>Hello World!</Text>
+      </View>
+      <View
+        style={{
+          backgroundColor: '#000',
+          borderColor: 'yellow',
+          borderWidth: 2,
+        }}
+      >
+        <Text style={{ color: 'red' }}>Hello World!</Text>
+        <Text style={{ color: '#000' }}>Hello World!</Text>
+        <Text style={{ color: 'white' }}>Hello World!</Text>
+        <Text style={{ color: 'green' }}>Hello World!</Text>
+      </View>
     </View>
   );
 }
